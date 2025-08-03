@@ -1,0 +1,14 @@
+import React from 'react';
+
+const LoadingSpinner: React.FC = () => {
+  return (
+    <div className="loading-spinner">
+      <div className="loading-spinner__content">
+        <div className="loading-spinner__circle"></div>
+        <p className="loading-spinner__text">Loading...</p>
+      </div>
+    </div>
+  );
+};
+
+export default LoadingSpinner;

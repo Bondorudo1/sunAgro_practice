@@ -1,3 +1,6 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
 *,
   *::before,
   *::after {
@@ -10,7 +13,10 @@
 
   body {
     line-height: 1.5;
+    font-family: 'Plus Jakarta Sans', sans-serif;
     -webkit-font-smoothing: antialiased;
+    letter-spacing:var(--spacing-letter) ;
+    background-color: white;
   }
 
   img,
@@ -70,4 +76,3 @@
   a {
     display: block;
   }
-}
