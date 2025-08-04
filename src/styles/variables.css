@@ -1,0 +1,114 @@
+/* src/styles/variables.css */
+:root {
+  /* Colors */
+  --color-primary: #ff6b35;
+  --color-primary-dark: #e5552a;
+  --color-primary-light: #ff8559;
+  --color-secondary: #ED6B21;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-darkgray:#172418;
+  --color-gray-100: #f8f9fa;
+  --color-gray-200: #e9ecef;
+  --color-gray-300: #dee2e6;
+  --color-gray-400: #ced4da;
+  --color-gray-500: #adb5bd;
+  --color-gray-600: #6c757d;
+  --color-gray-700: #495057;
+  --color-gray-800: #343a40;
+  --color-gray-900: #212529;
+
+  --image-shape:"M0.5 43C0.5 19.2518 19.7518 0 43.5 0H580.5C604.248 0 623.5 19.2518 623.5 43V309.5V350.5C623.5 374.248 604.248 393.5 580.5 393.5H548.282C524.534 393.5 505.282 412.752 505.282 436.5V471.468C505.282 492.196 488.479 509 467.75 509H312H43.5C19.7518 509 0.5 489.748 0.5 466V43Z";
+  
+  /* Typography */
+  /* --font-family-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Font Sizes */
+  --font-size-sm: 0.875rem;     /* 14px */
+  --font-size-base: 1rem;       /* 16px */
+  --font-size-lg: 1.125rem;     /* 18px */
+  --font-size-xl: 1.25rem;      /* 20px */
+  --font-size-2xl: 1.5rem;      /* 24px */
+  --font-size-3xl: 1.875rem;    /* 30px */
+  --font-size-4xl: 2.25rem;     /* 36px */
+  --font-size-5xl: 3rem;        /* 48px */
+  
+  /* Header specific font sizes */
+  --font-size-header-logo: 1.5rem;     /* 24px */
+  --font-size-header-nav: 1rem;        /* 16px */
+  --font-size-header-btn: 1.25rem;     /* 20px */
+  
+  /* Mobile font sizes */
+  --font-size-mobile-logo: 1.25rem;    /* 20px */
+  --font-size-mobile-nav: 1.125rem;    /* 18px */
+  
+  /* Spacing */
+  --spacing-2: 0.5rem;          /* 8px */
+  --spacing-3: 0.75rem;         /* 12px */
+  --spacing-3-5: 0.875rem;      /* 14px */
+  --spacing-4: 1rem;            /* 16px */
+  --spacing-5: 1.25rem;         /* 20px */
+  --spacing-6: 1.5rem;          /* 24px */
+  --spacing-7: 1.75rem;         /* 28px */
+  --spacing-8: 2rem;            /* 32px */
+  --spacing-12: 3rem;           /* 48px */
+  --spacing-16: 4rem;           /* 64px */
+  
+  /* Container */
+  --container-max-width: 90rem;
+  --container-padding: var(--spacing-7);
+  --container-padding-md: var(--spacing-5);
+  --container-padding-sm: var(--spacing-4);
+  
+  /* Header container */
+  --header-max-width: 1248px;
+  --header-height: 88px;
+  --header-height-mobile: 64px;
+  --header-padding: 0 16px;
+  --header-top-desktop: 56px;
+  --header-top-mobile: 30px;
+  
+  /* Grid */
+  --grid-columns: 12;
+  --grid-gap: var(--spacing-6);
+  --grid-gap-sm: var(--spacing-4);
+  --grid-gap-lg: var(--spacing-8);
+  
+  /* Border Radius */
+  --border-radius-card: 20px;
+  --border-radius-button: 25px;
+  --border-radius-button-primary: var(--border-radius-full);
+  --border-radius-large: 28px;
+  --border-radius-full: 9999px;
+
+  /* Background overlays */
+  --background-overlay-light: rgba(255, 255, 255, 0.06);
+  --background-overlay-medium: rgba(255, 255, 255, 0.1);
+  
+  /* Shadows */
+  
+  /* Button shadows */
+  --shadow-button-hover: 0 4px 12px rgba(255, 107, 53, 0.4);
+  --shadow-card: 0 8px 25px rgba(0, 0, 0, 0.1);
+  
+  /* Transitions */
+  --transition-duration-75: 75ms;
+  --transition-duration-200: 200ms;
+  --transition-duration-300: 300ms;
+  
+  
+  /* Z-Index */
+  --z-index-sticky: 1020;
+  
+
+  /* Opacity values */
+  --opacity-overlay: 0.06;
+  --opacity-hover: 0.8;
+  /* Blur effects */
+  --blur-light: blur(4px);
+  --blur-heavy: blur(50px);
+}
